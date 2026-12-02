@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 | College Fest</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #fff; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: #111c33; }
+    nav h2 { color: #38bdf8; }
+    nav a { color: #fff; text-decoration: none; margin-left: 20px; }
+    .hero { text-align: center; padding: 110px 20px; background: linear-gradient(135deg, #172554, #312e81); }
+    .hero h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin-bottom: 20px; }
+    .hero span { color: #38bdf8; }
+    .hero p { color: #cbd5e1; margin-bottom: 30px; }
+    button { padding: 12px 25px; background: #38bdf8; border: 0; border-radius: 6px; font-weight: bold; cursor: pointer; }
+    .events { padding: 55px 8%; text-align: center; }
+    .event-container { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; margin-top: 30px; }
+    .card { background: #1e293b; padding: 30px; border-radius: 12px; width: 250px; }
+    .card h3 { color: #38bdf8; margin-bottom: 12px; }
+    .card p, .about-copy { color: #cbd5e1; line-height: 1.6; }
+    footer { text-align: center; padding: 20px; background: #111c33; color: #94a3b8; }
+    @media (max-width: 600px) {
+      nav { flex-direction: column; gap: 14px; }
+      nav a { margin: 0 8px; }
+      .hero { padding: 80px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>TechFest 2026</h2>
+    <div>
+      <a href="#">Home</a>
+      <a href="#events">Events</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+  <main>
+    <section class="hero">
+      <h1>WELCOME TO <span>TECHFEST 2026</span></h1>
+      <p>Innovate. Create. Compete. Experience the future of technology!</p>
+      <button onclick="document.getElementById('events').scrollIntoView({behavior:'smooth'})">Explore Events</button>
+    </section>
+    <section class="events" id="events">
+      <h2>Our Featured Events</h2>
+      <div class="event-container">
+        <article class="card"><h3>💻 Coding Battle</h3><p>Challenge your programming and problem-solving skills.</p></article>
+        <article class="card"><h3>🤖 Robotics</h3><p>Build, innovate and showcase your robotic creations.</p></article>
+        <article class="card"><h3>🧠 Tech Quiz</h3><p>Test your knowledge of technology and innovation.</p></article>
+      </div>
+    </section>
+    <section class="events" id="about">
+      <h2>About TechFest</h2>
+      <p class="about-copy" style="margin-top: 15px;">TechFest is a college-level technical festival bringing together creative minds, developers and innovators to learn, compete and grow.</p>
+    </section>
+  </main>
+  <footer><p>© 2026 College TechFest | All Rights Reserved</p></footer>
+</body>
+</html>
